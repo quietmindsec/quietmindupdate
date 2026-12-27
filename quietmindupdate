@@ -1,0 +1,30 @@
+#!/data/data/com.termux/files/usr/bin/bash
+# quietmindupdate.sh - Setup con colores
+
+# Definir colores
+RED='\033[0;31m'
+GREEN='\033[0;32m'
+YELLOW='\033[1;33m'
+BLUE='\033[0;34m'
+CYAN='\033[0;36m'
+RESET='\033[0m'
+
+clear
+echo -e "${CYAN}🚀 Iniciando quietmindupdate.sh${RESET}"
+echo -e "${BLUE}===================================================${RESET}"
+
+echo -e "${YELLOW}📡 Actualizando repositorios...${RESET}"
+pkg update -y && pkg upgrade -y
+
+echo -e "${YELLOW}🔑 Activando repositorios extra...${RESET}"
+pkg install -y root-repo unstable-repo x11-repo
+
+echo -e "${YELLOW}📦 Instalando paquetes esenciales...${RESET}"
+pkg install -y bash vim curl wget git openssh openssl python ruby perl php figlet sl cmatrix cowsay nmap
+
+echo -e "${YELLOW}📦 Instalando paquetes extra...${RESET}"
+pkg install -y python2 whois crunch exiftool wireless-tools
+
+echo -e "${BLUE}========================================${RESET}"
+echo -e "${GREEN}✅ ¡Todo listo y actualizado en Termux!${RESET}"
+echo -e "${BLUE}========================================${RESET}" 

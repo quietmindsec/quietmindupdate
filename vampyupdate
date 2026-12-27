@@ -1,5 +1,5 @@
 #!/data/data/com.termux/files/usr/bin/bash
-# vampyupdate.sh - Setup con colores
+# quietmindupdate.sh - Setup con colores
 
 # Definir colores
 RED='\033[0;31m'
@@ -10,7 +10,7 @@ CYAN='\033[0;36m'
 RESET='\033[0m'
 
 clear
-echo -e "${CYAN}🚀 Iniciando vampyupdate.sh${RESET}"
+echo -e "${CYAN}🚀 Iniciando quietmindupdate.sh${RESET}"
 echo -e "${BLUE}===================================================${RESET}"
 
 echo -e "${YELLOW}📡 Actualizando repositorios...${RESET}"
